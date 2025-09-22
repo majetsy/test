@@ -1,0 +1,1 @@
+export * as API_MP from './user.api'

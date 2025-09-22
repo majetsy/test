@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+*::-webkit-scrollbar {
+  overflow-y: scroll;
+  overflow-x: scroll;
+  display: none;
+}
+
+.transition-left-in {
+  animation: left-in 400ms ease-out forwards;
+}
+
+.transition-right-in {
+  animation: right-in 400ms ease-out forwards;
+}
+
+@keyframes left-in {
+  from {
+    opacity: 0.8;
+    transform: translateX(-80%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0px);
+  }
+}
+
+@keyframes right-in {
+  from {
+    opacity: 0.8;
+    transform: translateX(80%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0px);
+  }
+}

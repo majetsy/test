@@ -1,0 +1,10 @@
+{
+  "TOAST": {
+    "SUCCESS": "/toast/success.png",
+    "ERROR": "/toast/error.png"
+  },
+
+  "RIVE": {
+    "LOADER": "/rive/loader_dark.riv"
+  }
+}
